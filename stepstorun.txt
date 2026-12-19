@@ -13,7 +13,7 @@ AI-CREDIT-CARD-FRAUD-DETECTION-SYSTEM
 Open a terminal and run:
 
 ```powershell
-cd C:\Users\ayush\OneDrive\Documents\AI-CREDIT-CARD-FRAUD-DETECTION-SYSTEM
+cd C:\Users\vikas\OneDrive\Documents\AI-CREDIT-CARD-FRAUD-DETECTION-SYSTEM
 
 .\venv\Scripts\Activate.ps1
 ```
